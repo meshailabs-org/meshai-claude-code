@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 0.2.1 - 2026-08-11
+
+- Require `meshai-sdk[tracer]>=0.6.0` so new installs and upgrades use the
+  latest SDK privacy boundary and input-capture support.
+- Keep Claude Code telemetry metadata-only by default. This dependency update
+  does not enable prompt capture or change the connector's existing,
+  per-tool content allowlist.
+
 ## 0.2.0 - 2026-08-02
 
 Telemetry now exports to `https://ingest.meshai.dev` instead of
