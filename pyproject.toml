@@ -50,6 +50,9 @@ dev = [
     "ruff>=0.8.0,<0.16",
 ]
 
+[tool.hatch.build.targets.sdist]
+exclude = ["AGENTS.md", "CLAUDE.md"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/meshai_cc"]
 
