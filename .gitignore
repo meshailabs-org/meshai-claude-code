@@ -6,3 +6,7 @@ __pycache__/
 
 # Local git worktrees created by tooling; never part of the package.
 .worktree-*/
+
+# Agent rules files are local only (not committed to public repos)
+AGENTS.md
+CLAUDE.md
